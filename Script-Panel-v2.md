@@ -9,56 +9,56 @@ script panel v2, the successor to become fumo panel, is a modular exploit gui fo
 in order to get the panel, you first have to run
 `loadstring("https://raw.githubusercontent.com/ceat-ceat/stuff/main/scriptpanelv2")()`
 in any script to load up the panel. this assigns a metatable to _G.ScriptPanelv2 that contains a function for you to add your interface.
-to add a script panel, you run `_G.ScriptPanelv2:AddScript(string Name,Color3 Color)` where `Name` is the text you want to display at the top of the column and `Color` is the color that will be displayed on the column and returns a `Script Interface Object`. this will create the base of the entire interface for your script
+to add a script panel, you run `_G.ScriptPanelv2:AddScript(string Name,Color3 Color)` where `Name` is the text you want to display at the top of the column and `Color` is the color that will be displayed on the column and returns a [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object). this will create the base of the entire interface for your script
 
 ![the beginning of an interface](https://cdn.discordapp.com/attachments/865987051107123201/865990614646915092/unknown.png)
 # _**_G.ScriptPanelv2**_
 ## Functions
-### `Script Interface Object` AddScript(`string` Name,`Color3` Color)
+### [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object) AddScript(`string` Name,`Color3` Color)
 
-Creates the base of the `Script Interface Object`'s ui and returns a `Script Interface Object`
+Creates the base of the [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object)'s ui and returns a `Script Interface Object`
 
-### `Script Interface Object` GetScript(`string` Name)
+### [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object) GetScript(`string` Name)
 
-returns a `Script Interface Object` with the same name as specified, if any
+returns a [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object) with the same name as specified, if any
 
 
-the below will go over what you can do with a _**Script Interface Object**_
+the below will go over what you can do with a [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object)
 # _**Script Interface Object**_
 ## Functions
-### `Item` AddItem(`string` ItemType name, `table` Config table)
-adds an interactable item to the script ui and returns and `Item`
+### [`Item`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#item) AddItem(`string` ItemType name, `table` Config table)
+adds an interactable item to the script interface and returns and [`Item`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#item)
 
-### `Item` GetItem(`string` Name)
-returns an `Item` in the `Script Interface Object` with the same name as specified, if any
+### [`Item`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#item) GetItem(`string` Name)
+returns an [`Item`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#item) in the [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object) with the same name as specified, if any
 
-### `Category` AddCategory(`string` Name)
-adds a new list under the main script list with the specified name and the same color as the main script list and returns a _**Category**_
+### [`Category`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#category) AddCategory(`string` Name)
+adds a new list under the main script list with the specified name and the same color as the main script list and returns a [`Category`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#category)
 
 
-### `Category` GetCategory(`string` Name)
-returns a `Category` in the `Script Interface Object` with the same name as specified, if any
+### [`Category`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#category) GetCategory(`string` Name)
+returns a [`Category`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#category) in the [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object) with the same name as specified, if any
 
 ### `void` Remove()
-removes the `Script Interface Object` and everything in it from the main interface, should be used in a kill script function
+removes the [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object) and everything in it from the main interface, should be used in a kill script function
 
 # _**Category**_
 ![Category](https://cdn.discordapp.com/attachments/865987051107123201/866001612622790676/unknown.png)
 
 ## Functions
-### `Item` AddItem(`string` ItemType name, `table` Config table)
-adds an interactable item to the category ui and returns and `Item`
+### [`Item`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#item) AddItem(`string` ItemType name, `table` Config table)
+adds an interactable item to the [`Category`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#category) ui and returns and [`Item`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#item)
 
-### `Item` GetItem(`string` Name)
-returns an `Item` in the `Category` with the same name as specified, if any
+### [`Item`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#item) GetItem(`string` Name)
+returns an [`Item`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#item) in the [`Category`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#category) with the same name as specified, if any
 
 ### `void` Remove()
-removes the `Category` and everything in it from the script interface
+removes the [`Category`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#category) and everything in it from the script interface
 
 # _**Item**_
 ## Functions
 ### `void` Remove()
-removes the `Item` from the `Script Interface Object`/`Category` interface
+removes the [`Item`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#item) from the [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object)/[`Category`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#category) interface
 
 ## ItemTypes
 ## String
