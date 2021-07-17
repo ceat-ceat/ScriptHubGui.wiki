@@ -9,14 +9,16 @@ script panel v2, the successor to become fumo panel, is a modular exploit gui fo
 in order to get the panel, you first have to run
 `loadstring("https://raw.githubusercontent.com/ceat-ceat/stuff/main/scriptpanelv2")()`
 in any script to load up the panel. this assigns a metatable to _G.ScriptPanelv2 that contains a function for you to add your interface.
-to add a script panel, you run `_G.ScriptPanelv2:AddScript(string Name,Color3 Color)` where `Name` is the text you want to display at the top of the column and `Color` is the color that will be displayed on the column and returns a [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object). this will create the base of the entire interface for your script
+to add a script panel, you run `_G.ScriptPanelv2:AddScript(string Name,Color3 Color,SortOrder SortOrder)` where `Name` is the text you want to display at the top of the column, `Color` is the color that will be displayed on the column and where 'SortOrder' is how the interface will dispaly items and returns a [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object). this will create the base of the entire interface for your script
 
 ![the beginning of an interface](https://cdn.discordapp.com/attachments/865987051107123201/865990614646915092/unknown.png)
 # _**_G.ScriptPanelv2**_
 ## Functions
-### [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object) AddScript(`string` Name,`Color3` Color)
+### [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object) AddScript(`string` Name,`Color3` Color,[`EnumItem`](https://developer.roblox.com/api-reference/datatype/EnumItem) [SortOrder](https://developer.roblox.com/api-reference/enum/SortOrder))
 
 Creates the base of the [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object)'s ui and returns a [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object)
+
+SortOrder determines how the interface will order its [`Items`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#item) and [`Categories`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#category). It Accepts [`Enum.SortOrder.Name`](https://developer.roblox.com/api-reference/enum/SortOrder), [`Enum.SortOrder.LayoutOrder`](https://developer.roblox.com/api-reference/enum/SortOrder), or nil, in which case it will default to [`Enum.SortOrder.Name`](https://developer.roblox.com/api-reference/enum/SortOrder)
 
 ### [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object) GetScript(`string` Name)
 
@@ -30,9 +32,10 @@ adds an interactable item to the script interface and returns and [`Item`](https
 ### [`Item`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#item) GetItem(`string` Name)
 returns an [`Item`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#item) in the [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object) with the same name as specified, if any
 
-### [`Category`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#category) AddCategory(`string` Name)
+### [`Category`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#category) AddCategory(`string` Name,[`EnumItem`](https://developer.roblox.com/api-reference/datatype/EnumItem) [SortOrder](https://developer.roblox.com/api-reference/enum/SortOrder))
 adds a new list under the main script list with the specified name and the same color as the main script list and returns a [`Category`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#category)
 
+SortOrder determines how the [`Category`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#category) will order its [`Items`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#item). It Accepts [`Enum.SortOrder.Name`](https://developer.roblox.com/api-reference/enum/SortOrder), [`Enum.SortOrder.LayoutOrder`](https://developer.roblox.com/api-reference/enum/SortOrder), or nil, in which case it will default to [`Enum.SortOrder.Name`](https://developer.roblox.com/api-reference/enum/SortOrder)
 
 ### [`Category`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#category) GetCategory(`string` Name)
 returns a [`Category`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#category) in the [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object) with the same name as specified, if any
@@ -71,6 +74,8 @@ Gives the user a textbox to type in
 the text to be displayed on the left side of the new item
 #### `string` Default - optional - default: ""
 the value the item will default to if the text in the textbox is empty
+#### `number` LayoutOrder - optional - default: 0
+determines how the item will be displayed with other items if the Script's [`SortOrder`](https://developer.roblox.com/api-reference/enum/SortOrder) is [`Enum.SortOrder.LayoutOrder`](https://developer.roblox.com/api-reference/enum/SortOrder)
 
 ### Events
 #### [`RBXScriptSignal`](https://developer.roblox.com/api-reference/datatype/RBXScriptSignal) Changed (`string` Value)
@@ -88,6 +93,8 @@ Gives the user a textbox to type numbers in
 the text to be displayed on the left side of the new item
 #### `number` Default - optional - default: 0
 the value the item will default to if the text in the textbox cannot be convert to a number or is empty
+#### `number` LayoutOrder - optional - default: 0
+determines how the item will be displayed with other items if the Script's [`SortOrder`](https://developer.roblox.com/api-reference/enum/SortOrder) is [`Enum.SortOrder.LayoutOrder`](https://developer.roblox.com/api-reference/enum/SortOrder)
 
 ### Events
 #### [`RBXScriptSignal`](https://developer.roblox.com/api-reference/datatype/RBXScriptSignal) Changed (`number` Value)
@@ -107,6 +114,8 @@ Gives the user a bar to click that alternates between true and false. When the v
 the text to be displayed on the left side of the new item
 #### `boolean` Default - optional - default: false
 the starting value of the boolean item
+#### `number` LayoutOrder - optional - default: 0
+determines how the item will be displayed with other items if the Script's [`SortOrder`](https://developer.roblox.com/api-reference/enum/SortOrder) is [`Enum.SortOrder.LayoutOrder`](https://developer.roblox.com/api-reference/enum/SortOrder)
 
 ### Events
 #### [`RBXScriptSignal`](https://developer.roblox.com/api-reference/datatype/RBXScriptSignal) Changed (`boolean` Value)
@@ -125,6 +134,8 @@ Gives the user a button to click
 the text to be displayed on the left side of the new item
 #### `string` Text - optional - default: `nil`
 the text to be displayed in the button
+#### `number` LayoutOrder - optional - default: 0
+determines how the item will be displayed with other items if the Script's [`SortOrder`](https://developer.roblox.com/api-reference/enum/SortOrder) is [`Enum.SortOrder.LayoutOrder`](https://developer.roblox.com/api-reference/enum/SortOrder)
 
 ### Events
 #### [`RBXScriptSignal`](https://developer.roblox.com/api-reference/datatype/RBXScriptSignal) Click ()
@@ -143,6 +154,8 @@ Gives the user a button that upon being clicked, will prompt the user with a "Pr
 the text to be displayed on the left side of the new item
 #### [`EnumItem`](https://developer.roblox.com/api-reference/datatype/EnumItem) [KeyCode](https://developer.roblox.com/api-reference/enum/KeyCode) - optional - default: [`Enum.KeyCode.E`](https://developer.roblox.com/api-reference/enum/KeyCode)
 the starting value of the KeyCode item
+#### `number` LayoutOrder - optional - default: 0
+determines how the item will be displayed with other items if the Script's [`SortOrder`](https://developer.roblox.com/api-reference/enum/SortOrder) is [`Enum.SortOrder.LayoutOrder`](https://developer.roblox.com/api-reference/enum/SortOrder)
 
 ### Events
 #### [`RBXScriptSignal`](https://developer.roblox.com/api-reference/datatype/RBXScriptSignal) Changed ([`EnumItem`](https://developer.roblox.com/api-reference/datatype/EnumItem) [KeyCode](https://developer.roblox.com/api-reference/enum/KeyCode))
