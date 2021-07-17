@@ -2,7 +2,11 @@
 script panel v2, the successor to become fumo panel, is a modular exploit gui for roblox that developers can use to create an interface that allows the user to customize what a script can do to their liking
 ![script panel v2 with 4 scripts active in become fumo](https://cdn.discordapp.com/attachments/865987051107123201/865987059008798730/unknown.png)
 ### Usage
-![panel demonstration](https://cdn.discordapp.com/attachments/865987051107123201/865988603678294026/unknown.png) in order to get the panel, you first have to run
+
+
+![panel demonstration](https://cdn.discordapp.com/attachments/865987051107123201/865988603678294026/unknown.png)
+
+in order to get the panel, you first have to run
 `loadstring("https://raw.githubusercontent.com/ceat-ceat/stuff/main/scriptpanelv2")()`
 in any script to load up the panel. this assigns a metatable to _G.ScriptPanelv2 that contains a function for you to add your interface.
 to add a script panel, you run `_G.ScriptPanelv2:AddScript(string Name,Color3 Color)` where `Name` is the text you want to display at the top of the column and `Color` is the color that will be displayed on the column and returns a _**Script Interface Object**_. this will create the base of the entire interface for your script
