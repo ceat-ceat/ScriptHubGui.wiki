@@ -16,7 +16,7 @@ to add a script panel, you run `_G.ScriptPanelv2:AddScript(string Name,Color3 Co
 ## Functions
 ### [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object) AddScript(`string` Name,`Color3` Color)
 
-Creates the base of the [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object)'s ui and returns a `Script Interface Object`
+Creates the base of the [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object)'s ui and returns a [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object)
 
 ### [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object) GetScript(`string` Name)
 
