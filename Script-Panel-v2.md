@@ -75,7 +75,7 @@ the text to be displayed on the left side of the new item
 the value the item will default to if the text in the textbox is empty
 
 ### Events
-#### `RBXScriptSignal` Changed (`string` Value)
+#### [`RBXScriptSignal`](https://developer.roblox.com/api-reference/datatype/RBXScriptSignal) Changed (`string` Value)
 Fires when the user stops focusing on the textbox created by AddItem() and passes the string typed in the textbox, if the textbox is empty, it will pass the default value instead
 
 ## Number
@@ -92,7 +92,7 @@ the text to be displayed on the left side of the new item
 the value the item will default to if the text in the textbox cannot be convert to a number or is empty
 
 ### Events
-#### `RBXScriptSignal` Changed (`number` Value)
+#### [`RBXScriptSignal`](https://developer.roblox.com/api-reference/datatype/RBXScriptSignal) Changed (`number` Value)
 Fires when the user stops focusing on the textbox created by AddItem() and passes the number typed in the textbox, if tonumber() cannot convert the text into a number or if the textbox is empty, it will pass the default value instead
 
 ## Boolean
@@ -111,7 +111,7 @@ the text to be displayed on the left side of the new item
 the starting value of the boolean item
 
 ### Events
-#### `RBXScriptSignal` Changed (`boolean` Value)
+#### [`RBXScriptSignal`](https://developer.roblox.com/api-reference/datatype/RBXScriptSignal) Changed (`boolean` Value)
 Fires when the user clicks the row created by AddItem(), the passed boolean alternates each time
 
 ## Button
@@ -129,7 +129,7 @@ the text to be displayed on the left side of the new item
 the text to be displayed in the button
 
 ### Events
-#### `RBXScriptSignal` Click ()
+#### [`RBXScriptSignal`](https://developer.roblox.com/api-reference/datatype/RBXScriptSignal) Click ()
 Fires when the user clicks the button created by AddItem()
 
 ## Keybind
@@ -143,9 +143,9 @@ Gives the user a button that upon being clicked, will prompt the user with a "Pr
 ### Config table
 #### `string` Name - required - default: nil
 the text to be displayed on the left side of the new item
-#### `EnumItem` KeyCode - optional - default: `Enum.KeyCode.E`
+#### [`EnumItem`](https://developer.roblox.com/api-reference/datatype/EnumItem) [KeyCode](https://developer.roblox.com/api-reference/enum/KeyCode) - optional - default: [`Enum.KeyCode.E`](https://developer.roblox.com/api-reference/enum/KeyCode)
 the starting value of the KeyCode item
 
 ### Events
-#### `RBXScriptSignal` Changed (`EnumItem` KeyCode)
+#### [`RBXScriptSignal`](https://developer.roblox.com/api-reference/datatype/RBXScriptSignal) Changed ([`EnumItem`](https://developer.roblox.com/api-reference/datatype/EnumItem) [KeyCode](https://developer.roblox.com/api-reference/enum/KeyCode))
 Fires when the user is finished inputting a new KeyCode into the item and passes a KeyCode
