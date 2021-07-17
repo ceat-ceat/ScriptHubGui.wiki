@@ -1,4 +1,4 @@
-# wiki with stuff about stuff
+## wiki with stuff about stuff
 
 [Home](https://github.com/ceat-ceat/stuff/wiki)
 
