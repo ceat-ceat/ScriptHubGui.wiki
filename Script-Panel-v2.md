@@ -1,7 +1,7 @@
 ### About
 script panel v2, the successor to become fumo panel, is a modular exploit gui for roblox that developers can use to create an interface that allows the user to customize what a script can do to their liking
 ![script panel v2 with 4 scripts active in become fumo](https://cdn.discordapp.com/attachments/865987051107123201/865987059008798730/unknown.png)
-### Usage
+### Setup
 
 
 ![panel demonstration](https://cdn.discordapp.com/attachments/865987051107123201/865988603678294026/unknown.png)
