@@ -17,17 +17,17 @@ to add a script panel, you run `_G.ScriptPanelv2:AddScript(string Name,Color3 Co
 the below will go over what you can do with a _**Script Interface Object**_
 # _**Script Interface Object**_
 ## Functions
-### AddItem(`string` ItemType name, `table` Config table)
+### `Item` AddItem(`string` ItemType name, `table` Config table)
 
 adds an interactable item to the script ui and returns and _**Item**_
 
 
-### AddCategory(`string` Name)
+### `Category` AddCategory(`string` Name)
 
 adds a new list under the main script list with the specified name and the same color as the main script list and returns a _**Category**_
 
 
-### Remove()
+### `void` Remove()
 
 removes the script and everything in it from the main interface, should be used in a kill script function
 
@@ -35,15 +35,15 @@ removes the script and everything in it from the main interface, should be used 
 ![Category](https://cdn.discordapp.com/attachments/865987051107123201/866001612622790676/unknown.png)
 
 ## Functions
-### AddItem(`string` ItemType name, `table` Config table)
+### `Item` AddItem(`string` ItemType name, `table` Config table)
 adds an interactable item to the category ui and returns and _**Item**_
 
-### Remove()
+### `void` Remove()
 removes the category and everything in it from the script interface
 
 # _**Item**_
 ## Functions
-### Remove()
+### `void` Remove()
 removes the item from the script/category interface
 
 ## ItemTypes
@@ -61,7 +61,7 @@ the text to be displayed on the left side of the new item
 the value the item will default to if the text in the textbox is empty
 
 ### Events
-#### Changed (`string` Value)
+#### `RBXScriptSignal` Changed (`string` Value)
 Fires when the user stops focusing on the textbox created by AddItem() and passes the string typed in the textbox, if the textbox is empty, it will pass the default value instead
 
 ## Number
@@ -78,7 +78,7 @@ the text to be displayed on the left side of the new item
 the value the item will default to if the text in the textbox cannot be convert to a number or is empty
 
 ### Events
-#### Changed (`number` Value)
+#### `RBXScriptSignal` Changed (`number` Value)
 Fires when the user stops focusing on the textbox created by AddItem() and passes the number typed in the textbox, if tonumber() cannot convert the text into a number or if the textbox is empty, it will pass the default value instead
 
 ## Boolean
@@ -97,7 +97,7 @@ the text to be displayed on the left side of the new item
 the starting value of the boolean item
 
 ### Events
-#### Changed (`boolean` Value)
+#### `RBXScriptSignal` Changed (`boolean` Value)
 Fires when the user clicks the row created by AddItem(), the passed boolean alternates each time
 
 ## Button
@@ -115,7 +115,7 @@ the text to be displayed on the left side of the new item
 the text to be displayed in the button
 
 ### Events
-#### Click (`void`)
+#### `RBXScriptSignal` Click ()
 Fires when the user clicks the button created by AddItem()
 
 ## Keybind
@@ -133,5 +133,5 @@ the text to be displayed on the left side of the new item
 the starting value of the KeyCode item
 
 ### Events
-#### Changed (`EnumItem` KeyCode)
+#### `RBXScriptSignal` Changed (`EnumItem` KeyCode)
 Fires when the user is finished inputting a new KeyCode into the item and passes a KeyCode
