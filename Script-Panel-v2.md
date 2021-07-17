@@ -9,16 +9,16 @@ script panel v2, the successor to become fumo panel, is a modular exploit gui fo
 in order to get the panel, you first have to run
 `loadstring("https://raw.githubusercontent.com/ceat-ceat/stuff/main/scriptpanelv2")()`
 in any script to load up the panel. this assigns a metatable to _G.ScriptPanelv2 that contains a function for you to add your interface.
-to add a script panel, you run `_G.ScriptPanelv2:AddScript(string Name,Color3 Color,SortOrder SortOrder)` where `Name` is the text you want to display at the top of the column, `Color` is the color that will be displayed on the column and where 'SortOrder' is how the interface will dispaly items and returns a [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object). this will create the base of the entire interface for your script
+to add a script panel, you run `_G.ScriptPanelv2:AddScript(string Name,)` where `Name` is the text you want to display at the top of the column and returns a [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object). this will create the base of the entire interface for your script
 
 ![the beginning of an interface](https://cdn.discordapp.com/attachments/865987051107123201/865990614646915092/unknown.png)
 # _**_G.ScriptPanelv2**_
 ## Functions
-### [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object) AddScript(`string` Name,`Color3` Color,[`EnumItem`](https://developer.roblox.com/api-reference/datatype/EnumItem) [SortOrder](https://developer.roblox.com/api-reference/enum/SortOrder))
+### [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object) AddScript(`string` Name,`Color3` Color,[`EnumItem`](https://developer.roblox.com/api-reference/datatype/EnumItem) [Item SortOrder](https://developer.roblox.com/api-reference/enum/SortOrder),[`EnumItem`](https://developer.roblox.com/api-reference/datatype/EnumItem) [Category SortOrder](https://developer.roblox.com/api-reference/enum/SortOrder))
 
 Creates the base of the [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object)'s ui and returns a [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object)
 
-SortOrder determines how the interface will order its [`Items`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#item) and [`Categories`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#category). It Accepts [`Enum.SortOrder.Name`](https://developer.roblox.com/api-reference/enum/SortOrder), [`Enum.SortOrder.LayoutOrder`](https://developer.roblox.com/api-reference/enum/SortOrder), or nil, in which case it will default to [`Enum.SortOrder.Name`](https://developer.roblox.com/api-reference/enum/SortOrder)
+Item SortOrder determines how the interface should order its [`Items`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#item) while Category SortOrder determines how the interface should order its [`Categories`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#category). Both accept [`Enum.SortOrder.Name`](https://developer.roblox.com/api-reference/enum/SortOrder), [`Enum.SortOrder.LayoutOrder`](https://developer.roblox.com/api-reference/enum/SortOrder), or nil, in which case it will default to [`Enum.SortOrder.Name`](https://developer.roblox.com/api-reference/enum/SortOrder)
 
 ### [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object) GetScript(`string` Name)
 
@@ -32,10 +32,12 @@ adds an interactable item to the script interface and returns and [`Item`](https
 ### [`Item`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#item) GetItem(`string` Name)
 returns an [`Item`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#item) in the [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object) with the same name as specified, if any
 
-### [`Category`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#category) AddCategory(`string` Name,[`EnumItem`](https://developer.roblox.com/api-reference/datatype/EnumItem) [SortOrder](https://developer.roblox.com/api-reference/enum/SortOrder))
+### [`Category`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#category) AddCategory(`string` Name,[`EnumItem`](https://developer.roblox.com/api-reference/datatype/EnumItem) [SortOrder](https://developer.roblox.com/api-reference/enum/SortOrder),`number` LayoutOrder)
 adds a new list under the main script list with the specified name and the same color as the main script list and returns a [`Category`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#category)
 
 SortOrder determines how the [`Category`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#category) will order its [`Items`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#item). It Accepts [`Enum.SortOrder.Name`](https://developer.roblox.com/api-reference/enum/SortOrder), [`Enum.SortOrder.LayoutOrder`](https://developer.roblox.com/api-reference/enum/SortOrder), or nil, in which case it will default to [`Enum.SortOrder.Name`](https://developer.roblox.com/api-reference/enum/SortOrder)
+
+LayoutOrder determines what order the category should be displayed with other categories if the [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object)'s SortOrder is [`Enum.SortOrder.LayoutOrder`](https://developer.roblox.com/api-reference/enum/SortOrder)
 
 ### [`Category`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#category) GetCategory(`string` Name)
 returns a [`Category`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#category) in the [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object) with the same name as specified, if any
