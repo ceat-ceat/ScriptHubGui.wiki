@@ -9,26 +9,37 @@ script panel v2, the successor to become fumo panel, is a modular exploit gui fo
 in order to get the panel, you first have to run
 `loadstring("https://raw.githubusercontent.com/ceat-ceat/stuff/main/scriptpanelv2")()`
 in any script to load up the panel. this assigns a metatable to _G.ScriptPanelv2 that contains a function for you to add your interface.
-to add a script panel, you run `_G.ScriptPanelv2:AddScript(string Name,Color3 Color)` where `Name` is the text you want to display at the top of the column and `Color` is the color that will be displayed on the column and returns a _**Script Interface Object**_. this will create the base of the entire interface for your script
+to add a script panel, you run `_G.ScriptPanelv2:AddScript(string Name,Color3 Color)` where `Name` is the text you want to display at the top of the column and `Color` is the color that will be displayed on the column and returns a `Script Interface Object`. this will create the base of the entire interface for your script
 
 ![the beginning of an interface](https://cdn.discordapp.com/attachments/865987051107123201/865990614646915092/unknown.png)
+# _**_G.ScriptPanelv2**_
+## Functions
+### `Script Interface Object` AddScript(`string` Name,`Color3` Color)
+
+Creates the base of the `Script Interface Object`'s ui and returns a `Script Interface Object`
+
+### `Script Interface Object` GetScript(`string` Name)
+
+returns a `Script Interface Object` with the same name as specified, if any
 
 
 the below will go over what you can do with a _**Script Interface Object**_
 # _**Script Interface Object**_
 ## Functions
 ### `Item` AddItem(`string` ItemType name, `table` Config table)
+adds an interactable item to the script ui and returns and `Item`
 
-adds an interactable item to the script ui and returns and _**Item**_
-
+### `Item` GetItem(`string` Name)
+returns an `Item` in the `Script Interface Object` with the same name as specified, if any
 
 ### `Category` AddCategory(`string` Name)
-
 adds a new list under the main script list with the specified name and the same color as the main script list and returns a _**Category**_
 
 
-### `void` Remove()
+### `Category` GetCategory(`string` Name)
+returns a `Category` in the `Script Interface Object` with the same name as specified, if any
 
+### `void` Remove()
 removes the script and everything in it from the main interface, should be used in a kill script function
 
 # _**Category**_
@@ -36,7 +47,10 @@ removes the script and everything in it from the main interface, should be used 
 
 ## Functions
 ### `Item` AddItem(`string` ItemType name, `table` Config table)
-adds an interactable item to the category ui and returns and _**Item**_
+adds an interactable item to the category ui and returns and `Item`
+
+### `Item` GetItem(`string` Name)
+returns an `Item` in the `Category` with the same name as specified, if any
 
 ### `void` Remove()
 removes the category and everything in it from the script interface
