@@ -1,5 +1,5 @@
 theres no much to this one so im gonna make it quick
-# Usage
+# Setup
 you first run `loadstring(game:HttpGet("https://raw.githubusercontent.com/ceat-ceat/stuff/main/fake%20bindable"))()` to setup `_G.FakeBindable`
 
 you then use `_G.FakeBindable.new()` to create a [`Fake BindableEvent`](https://github.com/ceat-ceat/stuff/wiki/Fake-Bindable#fake-bindableevent) and from there you can use it as normal
