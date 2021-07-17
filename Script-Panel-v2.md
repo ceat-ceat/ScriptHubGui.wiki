@@ -24,6 +24,8 @@ adds a new list under the main script list with the specified name and the same 
 removes the script and everything in it from the main interface, should be used in a kill script function
 
 # _**Category**_
+![Category](https://cdn.discordapp.com/attachments/865987051107123201/866001612622790676/unknown.png)
+
 ## Functions
 ### AddItem(`string` ItemType name, `table` Config table)
 adds an interactable item to the category ui and returns and _**Item**_
