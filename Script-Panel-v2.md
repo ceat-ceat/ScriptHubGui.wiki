@@ -22,8 +22,6 @@ Creates the base of the [`Script Interface Object`](https://github.com/ceat-ceat
 
 returns a [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object) with the same name as specified, if any
 
-
-the below will go over what you can do with a [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object)
 # _**Script Interface Object**_
 ## Functions
 ### [`Item`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#item) AddItem(`string` ItemType name, `table` Config table)
