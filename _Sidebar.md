@@ -1,4 +1,4 @@
-[About](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#about)
+[Script Panel v2](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2)
 
 
 [Setup](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#setup)
