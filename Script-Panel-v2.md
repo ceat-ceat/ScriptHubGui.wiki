@@ -72,12 +72,11 @@ Gives the user a textbox to type in
 ![String ItemType](https://cdn.discordapp.com/attachments/865987051107123201/865999896603525150/unknown.png)
 
 ### Config table
-#### `string` Name - required - default: `nil`
-the text to be displayed on the left side of the new item
-#### `string` Default - optional - default: ""
-the value the item will default to if the text in the textbox is empty
-#### `number` LayoutOrder - optional - default: 0
-determines how the item will be displayed with other items if the Script's [`SortOrder`](https://developer.roblox.com/api-reference/enum/SortOrder) is [`Enum.SortOrder.LayoutOrder`](https://developer.roblox.com/api-reference/enum/SortOrder)
+| type    | Name    | Required? | Default | Desc |
+| ------- | --------| --------- | ------- | ---- |
+|`string` | Name    | required  | `nil`   | the text to be displayed on the left side of the new item |
+|`string` | Default | optional  | `""`    | the value the item will default to if the text in the textbox is empty |
+|`number` | LayoutOrder | optional  | `0`   | determines how the item will be displayed with other items if the Script's [`SortOrder`](https://developer.roblox.com/api-reference/enum/SortOrder) is [`Enum.SortOrder.LayoutOrder`](https://developer.roblox.com/api-reference/enum/SortOrder) |
 
 ### Events
 #### [`RBXScriptSignal`](https://developer.roblox.com/api-reference/datatype/RBXScriptSignal) Changed (`string` Value)
@@ -91,12 +90,11 @@ Gives the user a textbox to type numbers in
 ![Number ItemType](https://cdn.discordapp.com/attachments/865987051107123201/866000116888502272/unknown.png)
 
 ### Config table
-#### `string` Name - required - default: `nil`
-the text to be displayed on the left side of the new item
-#### `number` Default - optional - default: 0
-the value the item will default to if the text in the textbox cannot be convert to a number or is empty
-#### `number` LayoutOrder - optional - default: 0
-determines how the item will be displayed with other items if the Script's [`SortOrder`](https://developer.roblox.com/api-reference/enum/SortOrder) is [`Enum.SortOrder.LayoutOrder`](https://developer.roblox.com/api-reference/enum/SortOrder)
+| type    | Name    | Required? | Default | Desc |
+| ------- | --------| --------- | ------- | ---- |
+|`string` | Name    | required  | `nil`   | the text to be displayed on the left side of the new item |
+|`number` | Default | optional  | `0`     | the value the item will default to if the text in the textbox cannot be convert to a number or is empty |
+|`number` | LayoutOrder | optional | `0` | determines how the item will be displayed with other items if the Script's [`SortOrder`](https://developer.roblox.com/api-reference/enum/SortOrder) is [`Enum.SortOrder.LayoutOrder`](https://developer.roblox.com/api-reference/enum/SortOrder)
 
 ### Events
 #### [`RBXScriptSignal`](https://developer.roblox.com/api-reference/datatype/RBXScriptSignal) Changed (`number` Value)
@@ -112,12 +110,11 @@ Gives the user a bar to click that alternates between true and false. When the v
 
 ### Config table
 
-#### `string` Name - required - default: `nil`
-the text to be displayed on the left side of the new item
-#### `boolean` Default - optional - default: false
-the starting value of the boolean item
-#### `number` LayoutOrder - optional - default: 0
-determines how the item will be displayed with other items if the Script's [`SortOrder`](https://developer.roblox.com/api-reference/enum/SortOrder) is [`Enum.SortOrder.LayoutOrder`](https://developer.roblox.com/api-reference/enum/SortOrder)
+| type    | Name    | Required? | Default | Desc |
+| ------- | --------| --------- | ------- | ---- |
+|`string` | Name    | required  | `nil`   | the text to be displayed on the left side of the new item |
+|`boolean` | Default | optional | `false` | the starting value of the boolean item |
+|`number` | LayoutOrder | optional | `0` | determines how the item will be displayed with other items if the Script's [`SortOrder`](https://developer.roblox.com/api-reference/enum/SortOrder) is [`Enum.SortOrder.LayoutOrder`](https://developer.roblox.com/api-reference/enum/SortOrder) |
 
 ### Events
 #### [`RBXScriptSignal`](https://developer.roblox.com/api-reference/datatype/RBXScriptSignal) Changed (`boolean` Value)
@@ -132,12 +129,11 @@ Gives the user a button to click
 ![Button ItemType with text](https://cdn.discordapp.com/attachments/865987051107123201/866000708900618270/unknown.png)
 
 ### Config table
-#### `string` Name - required - default: `nil`
-the text to be displayed on the left side of the new item
-#### `string` Text - optional - default: `nil`
-the text to be displayed in the button
-#### `number` LayoutOrder - optional - default: 0
-determines how the item will be displayed with other items if the Script's [`SortOrder`](https://developer.roblox.com/api-reference/enum/SortOrder) is [`Enum.SortOrder.LayoutOrder`](https://developer.roblox.com/api-reference/enum/SortOrder)
+| type    | Name    | Required? | Default | Desc |
+| ------- | --------| --------- | ------- | ---- |
+|`string` | Name    | required  | `nil`   | the text to be displayed on the left side of the new item |
+|`string` | Text | optional | `nil` | the text to be displayed in the button |
+|`number` | LayoutOrder | optional | `0` | determines how the item will be displayed with other items if the Script's [`SortOrder`](https://developer.roblox.com/api-reference/enum/SortOrder) is [`Enum.SortOrder.LayoutOrder`](https://developer.roblox.com/api-reference/enum/SortOrder) |
 
 ### Events
 #### [`RBXScriptSignal`](https://developer.roblox.com/api-reference/datatype/RBXScriptSignal) Click ()
@@ -152,12 +148,11 @@ Gives the user a button that upon being clicked, will prompt the user with a "Pr
 ![Keybind ItemType in the 'Press a key' state](https://cdn.discordapp.com/attachments/865987051107123201/866000938786226186/unknown.png)
 
 ### Config table
-#### `string` Name - required - default: nil
-the text to be displayed on the left side of the new item
-#### [`EnumItem`](https://developer.roblox.com/api-reference/datatype/EnumItem) [KeyCode](https://developer.roblox.com/api-reference/enum/KeyCode) - optional - default: [`Enum.KeyCode.E`](https://developer.roblox.com/api-reference/enum/KeyCode)
-the starting value of the KeyCode item
-#### `number` LayoutOrder - optional - default: 0
-determines how the item will be displayed with other items if the Script's [`SortOrder`](https://developer.roblox.com/api-reference/enum/SortOrder) is [`Enum.SortOrder.LayoutOrder`](https://developer.roblox.com/api-reference/enum/SortOrder)
+| type    | Name    | Required? | Default | Desc |
+| ------- | --------| --------- | ------- | ---- |
+|`string` | Name    | required  | `nil`   | the text to be displayed on the left side of the new item |
+|[`EnumItem`](https://developer.roblox.com/api-reference/datatype/EnumItem) | [KeyCode](https://developer.roblox.com/api-reference/enum/KeyCode) | optional | [`Enum.KeyCode.E`](https://developer.roblox.com/api-reference/enum/KeyCode) | the starting value of the KeyCode item |
+|`number` | LayoutOrder | optional | `0` | determines how the item will be displayed with other items if the Script's [`SortOrder`](https://developer.roblox.com/api-reference/enum/SortOrder) is [`Enum.SortOrder.LayoutOrder`](https://developer.roblox.com/api-reference/enum/SortOrder) |
 
 ### Events
 #### [`RBXScriptSignal`](https://developer.roblox.com/api-reference/datatype/RBXScriptSignal) Changed ([`EnumItem`](https://developer.roblox.com/api-reference/datatype/EnumItem) [KeyCode](https://developer.roblox.com/api-reference/enum/KeyCode))
