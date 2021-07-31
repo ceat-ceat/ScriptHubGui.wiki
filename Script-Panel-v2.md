@@ -157,3 +157,28 @@ Gives the user a button that upon being clicked, will prompt the user with a "Pr
 ### Events
 #### [`RBXScriptSignal`](https://developer.roblox.com/api-reference/datatype/RBXScriptSignal) Changed ([`EnumItem`](https://developer.roblox.com/api-reference/datatype/EnumItem) [KeyCode](https://developer.roblox.com/api-reference/enum/KeyCode))
 Fires when the user is finished inputting a new KeyCode into the item and passes a KeyCode
+
+## Dropdown
+
+Gives the user a dropdown menu when clicked that gives one or more options defined by a script
+
+
+![Closed dropdown](https://cdn.discordapp.com/attachments/865987051107123201/871111218042142810/unknown.png)
+![Open dropdown](https://cdn.discordapp.com/attachments/865987051107123201/871111289672458240/unknown.png)
+
+### Config table
+| type    | Name    | Required? | Default | Desc |
+| ------- | --------| --------- | ------- | ---- |
+|`string` | Name    | required  | `nil`   | the text to be displayed on the left side of the new item |
+|`string` | Default | optional  | `nil`   | the starting value of the dropdown item, should be a string that corresponds with an index in the Values table, otherwise defaults to `nil` |
+|`double` | LayoutOrder | optional | `0` | determines how the item will be displayed with other items if the Script's [`SortOrder`](https://developer.roblox.com/api-reference/enum/SortOrder) is [`Enum.SortOrder.LayoutOrder`](https://developer.roblox.com/api-reference/enum/SortOrder) |
+|`array` | Values | required | `nil` | the values to be used in the dropdown menu where the index is the display text and the value is the value to set the item to when it is clicked, the value can be anything but `nil` because then it wont show on the menu |
+
+### A value in the Values array
+| Index | Value |
+| ---------------------- | ----- |
+| `string` Value name | something |
+
+### Events
+#### [`RBXScriptSignal`](https://developer.roblox.com/api-reference/datatype/RBXScriptSignal) Changed ([`EnumItem`](https://developer.roblox.com/api-reference/datatype/EnumItem) [KeyCode](https://developer.roblox.com/api-reference/enum/KeyCode))
+Fires when the user is finished inputting a new KeyCode into the item and passes a KeyCode
