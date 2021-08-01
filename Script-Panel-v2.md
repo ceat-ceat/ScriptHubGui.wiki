@@ -1,5 +1,5 @@
 ### About
-modular exploit gui for roblox that developers can use to create an interface that allows the user to customize what a script can do to their liking
+exploit gui lib
 ![script panel v2 with 4 scripts active in become fumo](https://cdn.discordapp.com/attachments/865987051107123201/865987059008798730/unknown.png)
 ### Setup
 
@@ -182,3 +182,25 @@ Gives the user a dropdown menu when clicked that gives one or more options defin
 ### Events
 #### [`RBXScriptSignal`](https://developer.roblox.com/api-reference/datatype/RBXScriptSignal) Changed ([`EnumItem`](https://developer.roblox.com/api-reference/datatype/EnumItem) [KeyCode](https://developer.roblox.com/api-reference/enum/KeyCode))
 Fires when the user is finished inputting a new KeyCode into the item and passes a KeyCode
+
+## ListDropdown
+
+Gives the user a dropdown menu that houses other items. It's like a subcategory. I'm pretty sure you can house ListDropdowns in ListDropdowns in ListDropdowns but the clipping is probably gonna be a problem until i do another way to do the opening animation
+
+
+![Closed listdropdown](https://cdn.discordapp.com/attachments/865987051107123201/871370490856501258/unknown.png)
+![Open listdropdown with other items in it](https://cdn.discordapp.com/attachments/865987051107123201/871370574302175303/unknown.png)
+
+### Config table
+| type    | Name    | Required? | Default | Desc |
+| ------- | --------| --------- | ------- | ---- |
+|`string` | Name    | required  | `nil`   | the text to be displayed on the left side of the new item |
+|`double` | LayoutOrder | optional | `0` | determines how the item will be displayed with other items if the Script's [`SortOrder`](https://developer.roblox.com/api-reference/enum/SortOrder) is [`Enum.SortOrder.LayoutOrder`](https://developer.roblox.com/api-reference/enum/SortOrder) |
+
+### Functions
+
+#### [`Item`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#item) AddItem(`string` ItemType name, `table` Config table)
+adds an interactable item to the `ListDropdown` and returns and [`Item`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#item)
+
+#### [`Item`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#item) GetItem(`string` Name)
+returns an [`Item`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#item) in the `ListDropdown` with the same name as specified, if any
