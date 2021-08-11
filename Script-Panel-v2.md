@@ -7,7 +7,9 @@ exploit gui lib
 ![panel demonstration](https://cdn.discordapp.com/attachments/865987051107123201/865988603678294026/unknown.png)
 
 in order to get the panel, you first have to run
-`loadstring("https://raw.githubusercontent.com/ceat-ceat/stuff/main/scriptpanelv2")()`
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/ceat-ceat/stuff/main/scriptpanelv2"))()
+```
 in any script to load up the panel. this assigns a metatable to _G.ScriptPanelv2 that contains a function for you to add your interface.
 to add a script panel, you run `_G.ScriptPanelv2:AddScript(string Name,)` where `Name` is the text you want to display at the top of the column and returns a [`Script Interface Object`](https://github.com/ceat-ceat/stuff/wiki/Script-Panel-v2#script-interface-object). this will create the base of the entire interface for your script
 
