@@ -173,7 +173,7 @@ It's just a button. It can display text if specified.
 ![Opened ListElement with no Elements](https://cdn.discordapp.com/attachments/865987051107123201/1087901433300533308/image.png)
 ![Opned ListElement with Elements, including another ListElement](https://cdn.discordapp.com/attachments/865987051107123201/1087901473880428553/image.png)
 
-A special Element does not not hold a Value but instead contains other Elements. A ListElement can also contain another ListElement
+A special Element does not hold a Value but instead contains other Elements. A ListElement can also contain another ListElement
 
 #### Properties
 | type | name | description |
