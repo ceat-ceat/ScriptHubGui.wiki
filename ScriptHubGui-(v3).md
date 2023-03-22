@@ -179,7 +179,7 @@ A special Element does not not hold a Value but instead contains other Elements.
 | type | name | description |
 | ---- | ---- | ----------- |
 | `{Element}` | <b>Elements</b> | Elements that are displayed under the ListElement |
-| `SortOrder` | <b>SortOrder</b> | Determines ho the ListElement will sort its Elements |
+| `SortOrder` | <b>SortOrder</b> | Determines how the ListElement will sort its Elements |
 
 #### Methods
 | return value | name | description |
